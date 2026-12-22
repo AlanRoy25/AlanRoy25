@@ -1,30 +1,25 @@
-<h1 align="center">Hi 👋, I'm Alan Roy</h1>
-<h3 align="center">"An enthusiastic Coding Explorer, exploring new frontiers to carve out my own future in the tech world."</h3>
-<img align="right" alt="Coding" width="400" src="https://t4.ftcdn.net/jpg/05/90/45/35/360_F_590453560_ugMuPncnGYB6XnJqmC8xiPQx4eg3jmMD.jpg">
+# Hi, I’m Alan Roy
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=alanroy25&label=Profile%20views&color=0e75b6&style=flat" alt="alanroy25" /> </p>
+I’m based in Dublin, Ireland, and hold an MSc in Information Systems from University College Dublin. I’m looking for a graduate role in **cloud engineering, DevOps or application support**.
 
-- 🔭 I am currently updating myself by learning the fundamentals of Mern techstack.
+I like figuring out how to catch problems before a release. For my master’s project, I deliberately broke the app to check that my CI pipeline would catch the error. It did.
 
-- 🌱 I’m currently learning **DSA, MERN Stack**
+## [Global Food Inflation Dashboard](https://github.com/AlanRoy25/food-inflation-dashboard)
 
-- 📫 How to reach me **alanroythomas4@gmail.com / 7028834169**
+I built this dashboard with **Python, Streamlit, pandas and Plotly** to compare global food prices with national inflation and geopolitical risk from 2000 to 2026.
 
-- ⚡ Fun fact **"I have a knack for bug hunting and persistence paid off! I was recognized for discovering vulnerabilities on a website, and after enduring numerous rejections, I finally received well-deserved swag rewards for my dedication to improving web security."**
+On every pull request and push to `main`, **GitHub Actions** runs a smoke test. If it passes, the workflow builds a **Docker** image, starts a container and checks that the app’s health endpoint responds.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/_alii25_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_alii25_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/alan-roy-0225a125/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/alan-roy-0225a125/" height="30" width="40" /></a>
-<a href="https://instagram.com/__alaaaan25__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="__alaaaan25__" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/@alanroy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@alanroy" height="30" width="40" /></a>
-</p>
+[CI workflow](https://github.com/AlanRoy25/food-inflation-dashboard/blob/main/.github/workflows/ci.yml) · [Smoke test](https://github.com/AlanRoy25/food-inflation-dashboard/blob/main/tests/test_app.py) · [Dockerfile](https://github.com/AlanRoy25/food-inflation-dashboard/blob/main/Dockerfile)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+## [Treat Your Car](https://github.com/AlanRoy25/tyc_v1)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=alanroy25&show_icons=true&locale=en&layout=compact" alt="alanroy25" /></p>
+I built a client website where customers can compare services, browse previous work and send an enquiry. I used **React, TypeScript and Tailwind CSS** and set up automatic deployments to a custom domain through **Vercel**.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=alanroy25&show_icons=true&locale=en" alt="alanroy25" /></p>
+## Security and cloud
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=alanroy25&" alt="alanroy25" /></p>
+Deutsche Telekom and SoundCloud recognised me in their security Halls of Fame for responsibly reporting vulnerabilities.
+
+I’m currently preparing for the **AWS Certified Solutions Architect – Associate** exam.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/alan-roy-0225a125/)
